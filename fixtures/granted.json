@@ -1,0 +1,26 @@
+[
+  {
+    "credential": "cred_calendar",
+    "scope": "read"
+  },
+  {
+    "credential": "cred_code",
+    "scope": "admin"
+  },
+  {
+    "credential": "cred_db",
+    "scope": "write"
+  },
+  {
+    "credential": "cred_docs",
+    "scope": "admin"
+  },
+  {
+    "credential": "cred_mail",
+    "scope": "write"
+  },
+  {
+    "credential": "cred_web",
+    "scope": "read"
+  }
+]
