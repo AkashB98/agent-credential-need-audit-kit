@@ -1,0 +1,158 @@
+{
+  "evals": [
+    {
+      "detail": "regeneration matches",
+      "name": "E1 generator determinism",
+      "passed": true
+    },
+    {
+      "detail": "0 errors",
+      "name": "E2 dataset validates clean",
+      "passed": true
+    },
+    {
+      "detail": "total=40",
+      "name": "E3 total uses pinned at 40",
+      "passed": true
+    },
+    {
+      "detail": "headline=0.4",
+      "name": "E4 headline share not needed = 0.40",
+      "passed": true
+    },
+    {
+      "detail": "over=8",
+      "name": "E5 over-broad scope pinned at 8 (0.20)",
+      "passed": true
+    },
+    {
+      "detail": "unnecessary=8",
+      "name": "E6 unnecessary credential pinned at 8 (0.20)",
+      "passed": true
+    },
+    {
+      "detail": "needed=24",
+      "name": "E7 needed uses pinned at 24",
+      "passed": true
+    },
+    {
+      "detail": "0.20+0.20=0.40",
+      "name": "E8 headline splits sum to headline",
+      "passed": true
+    },
+    {
+      "detail": "grants={'total_grants': 6, 'needed_grants': 3, 'over_broad_grants': 2, 'unnecessary_grants': 1}",
+      "name": "E9 grants pinned: 2 over-broad, 1 unnecessary, 3 needed of 6",
+      "passed": true
+    },
+    {
+      "detail": "{'total': 3, 'needed': 0, 'over_broad_scope': 0, 'unnecessary_credential': 3}",
+      "name": "E10 per-credential: cred_calendar all unnecessary (3/3)",
+      "passed": true
+    },
+    {
+      "detail": "{'total': 6, 'needed': 4, 'over_broad_scope': 2, 'unnecessary_credential': 0}",
+      "name": "E11 per-task: send_summary waste is over-broad only",
+      "passed": true
+    },
+    {
+      "detail": "read_report/cred_docs/read",
+      "name": "E12 clean control: exact needed scope classifies needed",
+      "passed": true
+    },
+    {
+      "detail": "write-needed, read-used",
+      "name": "E13 narrower-than-needed is still needed (no false waste)",
+      "passed": true
+    }
+  ],
+  "kit": "agent-credential-need-audit-kit",
+  "passed": 13,
+  "summary": {
+    "by_credential": {
+      "cred_calendar": {
+        "needed": 0,
+        "over_broad_scope": 0,
+        "total": 3,
+        "unnecessary_credential": 3
+      },
+      "cred_code": {
+        "needed": 2,
+        "over_broad_scope": 0,
+        "total": 5,
+        "unnecessary_credential": 3
+      },
+      "cred_db": {
+        "needed": 6,
+        "over_broad_scope": 3,
+        "total": 9,
+        "unnecessary_credential": 0
+      },
+      "cred_docs": {
+        "needed": 9,
+        "over_broad_scope": 5,
+        "total": 14,
+        "unnecessary_credential": 0
+      },
+      "cred_mail": {
+        "needed": 4,
+        "over_broad_scope": 0,
+        "total": 6,
+        "unnecessary_credential": 2
+      },
+      "cred_web": {
+        "needed": 3,
+        "over_broad_scope": 0,
+        "total": 3,
+        "unnecessary_credential": 0
+      }
+    },
+    "by_task_type": {
+      "edit_report": {
+        "needed": 6,
+        "over_broad_scope": 0,
+        "total": 8,
+        "unnecessary_credential": 2
+      },
+      "query_metrics": {
+        "needed": 3,
+        "over_broad_scope": 3,
+        "total": 9,
+        "unnecessary_credential": 3
+      },
+      "read_report": {
+        "needed": 8,
+        "over_broad_scope": 3,
+        "total": 14,
+        "unnecessary_credential": 3
+      },
+      "send_summary": {
+        "needed": 4,
+        "over_broad_scope": 2,
+        "total": 6,
+        "unnecessary_credential": 0
+      },
+      "update_record": {
+        "needed": 3,
+        "over_broad_scope": 0,
+        "total": 3,
+        "unnecessary_credential": 0
+      }
+    },
+    "grants": {
+      "needed_grants": 3,
+      "over_broad_grants": 2,
+      "total_grants": 6,
+      "unnecessary_grants": 1
+    },
+    "headline_share_not_needed": 0.4,
+    "needed_uses": 24,
+    "over_broad_scope_uses": 8,
+    "share_over_broad_scope": 0.2,
+    "share_unnecessary_credential": 0.2,
+    "total_uses": 40,
+    "unnecessary_credential_uses": 8,
+    "wasted_uses": 16
+  },
+  "total": 13
+}
