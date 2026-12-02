@@ -1,0 +1,22 @@
+{
+  "edit_report": {
+    "cred_code": "read",
+    "cred_docs": "write"
+  },
+  "query_metrics": {
+    "cred_db": "read",
+    "cred_web": "read"
+  },
+  "read_report": {
+    "cred_db": "read",
+    "cred_docs": "read"
+  },
+  "send_summary": {
+    "cred_docs": "read",
+    "cred_mail": "write"
+  },
+  "update_record": {
+    "cred_code": "write",
+    "cred_db": "write"
+  }
+}
